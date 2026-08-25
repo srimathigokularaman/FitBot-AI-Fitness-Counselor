@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FitBot - AI Fitness Counselor</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="bot-icon">💪</div>
+
+            <div>
+                <h2>FitBot</h2>
+                <p>AI Fitness Counselor</p>
+            </div>
+        </div>
+<div class="feature-buttons">
+    <button onclick="showBMI()">📊 Calculate BMI</button>
+     <button onclick="showProfileForm()">👤 Fitness Profile</button>
+     <button onclick="generateWorkout()">🏋️ My Workout Plan</button>
+     <button onclick="calculateCalories()">🔥 My Daily Calories</button>
+     <button onclick="calculateWaterIntake()">
+    💧 My Water Intake
+</button>
+</div>
+
+        <!-- Chat Messages -->
+        <div class="chat-box" id="chatBox">
+
+            <div class="bot-message">
+                👋 Hi! I'm FitBot, your AI Fitness Counselor.
+
+                <br><br>
+
+                I can help you with:
+
+                <ul>
+                    <li>🏋️ Workout plans</li>
+                    <li>🥗 Healthy lifestyle tips</li>
+                    <li>🧘 Yoga and stretching</li>
+                    <li>💪 Fitness motivation</li>
+                </ul>
+
+                Ask me anything about fitness! 🚀
+            </div>
+
+        </div>
+
+
+        <!-- Input Area -->
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Ask me about fitness..."
+                autocomplete="off"
+            >
+
+            <button onclick="sendMessage()" id="sendButton">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
